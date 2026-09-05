@@ -1,56 +1,56 @@
 #separator:Comma
 #html:true
 #columns:Hanzi,Pinyin,Schlüsselwort,Keyword,Erzählung,StrokeSVG,Rahmennummer,Primitivbedeutungen,Lektion
-一,yī,eins,one,,19968.svg,1,,1
-二,èr,zwei,two,,20108.svg,2,,1
-三,sān,drei,three,,19977.svg,3,,1
+一,yī,eins,one,Römische I auf der Seite,19968.svg,1,Fußboden/Zimmerdecke,1
+二,èr,zwei,two,Römische II auf der Seite,20108.svg,2,,1
+三,sān,drei,three,Römische III auf der Seite, 1+2=3,19977.svg,3,,1
 四,sì,vier,four,,22235.svg,4,,1
 五,wǔ,fünf,five,,20116.svg,5,,1
 六,liù,sechs,six,,20845.svg,6,,1
-七,qī,sieben,seven,,19971.svg,7,,1
+七,qī,sieben,seven,7 auf dem Kopf und spiegelverkehrt,19971.svg,7,gewürfelt/in Stücke geschnitten ,1
 八,bā,acht,eight,,20843.svg,8,,1
-九,jiǔ,neun,nine,,20061.svg,9,,1
-十,shí,zehn,ten,,21313.svg,10,,1
-口,kǒu,Mund,mouth,,21475.svg,11,,1
-日,rì,Tag,day,,26085.svg,12,,1
-月,yuè,Monat,month,,26376.svg,13,,1
-田,tián,Reisfeld,rice field,,30000.svg,14,,1
-目,mù,Auge,eye,,30446.svg,15,,1
-古,gǔ,altertümlich,ancient,,21476.svg,16,,2
-胡,hú,leichtsinnig,recklessly,,32993.svg,17,,2
-叶,yè,Blatt,leaf,,21494.svg,18,,2
-吾,wú,ich (literarisch),I (literary),,21566.svg,19,,2
-朋,péng,Gefährte,companion,,26379.svg,20,,2
-明,míng,hell,bright,,26126.svg,21,,2
-品,pǐn,Waren,goods,,21697.svg,22,,2
-晶,jīng,funkelnd,sparkling,,26230.svg,23,,2
-昌,chāng,gedeihlich,prosperous,,26124.svg,24,,2
-唱,chàng,singen,sing,,21809.svg,25,,2
-早,zǎo,früh,early,,26089.svg,26,,2
-旭,xù,aufgehende Sonne,rising sun,,26093.svg,27,,2
-世,shì,Generation,generation,,19990.svg,28,,2
-胃,wèi,Magen,stomach,,32963.svg,29,,2
-旦,dàn,Tagesanbruch,daybreak,,26086.svg,30,,2
-凹,āo,konkav,concave,,20985.svg,31,,2
-凸,tū,konvex,convex,,20984.svg,32,,2
-自,zì,selber,oneself,,33258.svg,33,,3
-白,bái,weiß,white,,30333.svg,34,,3
-百,bǎi,hundert,hundred,,30334.svg,35,,3
-皂,zào,Seife,soap,,30338.svg,36,,3
-旧,jiù,alt,old,,26087.svg,37,,3
-中,zhōng,Mitte,middle,,20013.svg,38,,3
-千,qiān,tausend,thousand,,21315.svg,39,,3
-舌,shé,Zunge,tongue,,33292.svg,40,,3
-升,shēng,Liter,liter,,21319.svg,41,,3
-丸,wán,Pille,pill,,20024.svg,42,,3
-卜,bǔ,Weissagung,divination,,21340.svg,43,,3
-占,zhān,wahrsagen,tell fortunes,,21344.svg,44,,3
-上,shàng,oben,above,,19978.svg,45,,3
-下,xià,unten,below,,19979.svg,46,,3
-卡,kǎ,Steckkarte,card,,21345.svg,47,,3
-卓,zhuó,hervorragend,eminent,,21331.svg,48,,3
-朝,cháo,Dynastie,dynasty,,26397.svg,49,,3
-嘲,cháo,verhöhnen,ridicule,,22066.svg,50,,3
+九,jiǔ,neun,nine,Der Kegler kegelt 9 Kegel um,20061.svg,9,Kegler, Kegelbahn, kegeln,1
+十,shí,zehn,ten,Römische X um 45° gedreht,21313.svg,10,Zehn, Nadel,1
+口,kǒu,Mund,mouth,,21475.svg,11,Mund oder Mündung,1
+日,rì,Tag,day,wenn man die Ecken rund macht, erkennt man ein lächelnde Sonne,26085.svg,12,Sonne, Tag oder plappernde Zunge,1
+月,yuè,Monat,month,„Mann im Mond“ im Profil,26376.svg,13,Mond, Körperteil oder Fleisch,1
+田,tián,Reisfeld,rice field,Reisfeld aus der Vogelperspektive,30000.svg,14,Reisfeld, selten auch Gehirn,1
+目,mù,Auge,eye,wenn man die Ecken rund macht, erkennt man aus den mittleren Strichen eine Iris,30446.svg,15,Auge, Augapfel, selten auch Netz (wenn das Zeichen auf Seite gedreht ist),1
+古,gǔ,altertümlich,ancient,Ähnelt vom Aussehen her einem Grabstein mit altertümlichen Figuren,21476.svg,16,altertümlich (so anschaulich wie möglich),2
+胡,hú,leichtsinnig,recklessly,leichtsinnig wie ein Spaziergang auf einem Friedhof bei Mondschein in einem Horrorfilm,32993.svg,17,,2
+叶,yè,Blatt,leaf,Kräuterhexe steckt 10 Blätter in den Mund,21494.svg,18,,2
+吾,wú,ich (literarisch),I (literary),fünf Mündungen,21566.svg,19,,2
+朋,péng,Gefährte,companion,Adam und Eva: „Fleisch aus meinem Fleische“,26379.svg,20,,2
+明,míng,hell,bright,am Tage durch Sonnenschein und in der Nacht durch den Mond(schein),26126.svg,21,,2
+品,pǐn,Waren,goods,offene Münder, sieht aus wie Pakete,21697.svg,22,,2
+晶,jīng,funkelnd,sparkling,funkelnd wie viele kleine Sonnen,26230.svg,23,,2
+昌,chāng,gedeihlich,prosperous,gedeihliche und sonnige Zeiten,26124.svg,24,,2
+唱,chàng,singen,sing,Chorleiter und zwei Münder mit trällernden Zungen,21809.svg,25,,2
+早,zǎo,früh,early,sieht aus wie eine Sonnenblume,26089.svg,26,Sonnenblume,2
+旭,xù,aufgehende Sonne,rising sun,die Sonne wird von einem Kegler jeden Morgen in die Luft geschleudert,26093.svg,27,,2
+世,shì,Generation,generation,zehn + zehn + zehn,19990.svg,28,,2
+胃,wèi,Magen,stomach,Körperteil, das das Gehirn in Gang hält,32963.svg,29,,2
+旦,dàn,Tagesanbruch,daybreak,Sonne, die gerade über dem Horizont aufgeht,26086.svg,30,,2
+凹,āo,konkav,concave,Einbuchtung,20985.svg,31,,2
+凸,tū,konvex,convex,Nach Außen gewölbt,20984.svg,32,,2
+自,zì,selber,oneself,der Tropfen zwischen die Augen - an die eigene Nase fassen,33258.svg,33,selber, Nase, Nüstern,3
+白,bái,weiß,white,ein Tropfen Sonne (Prisma),30333.svg,34,weiß, weißer Vogel, weiße Taube,3
+百,bǎi,hundert,hundred,In Japan ist der 99. Geburtstag der Beginn eines weißen Jahres - bis 100 kommt noch eins dazu,30334.svg,35,,3
+皂,zào,Seife,soap,der Dreck wird von der Seife in kleine Würfelchen geschnitten, bis alles wieder weiß ist,30338.svg,36,,3
+旧,jiù,alt,old,die guten alten Tage,26087.svg,37,,3
+中,zhōng,Mitte,middle,in der Lebensmitte nehmen viele Leute zu - als wäre der Mund von einem Krückstock aufgesperrt, um möglichst viel Essen runterschlingen zu können,20013.svg,38,,3
+千,qiān,tausend,thousand,eine Pipette, die zwei Nullen an die Zehn tropft,21315.svg,39,,3
+舌,shé,Zunge,tongue,als würden 1000 Münder mit einer Zunge sprechen,33292.svg,40,,3
+升,shēng,Liter,liter,Liter-Karaffe mit 1000 Nadeln,21319.svg,41,,3
+丸,wán,Pille,pill,Kegler, der sich dopt,20024.svg,42,Pillendöschen oder -fläschchen,3
+卜,bǔ,Weissagung,divination,sieht aus wie eine Wünschelrute/ein Zauerstab,21340.svg,43,,3
+占,zhān,wahrsagen,tell fortunes,Weissagung, die von einem Mund verkündet wird,21344.svg,44,,3
+上,shàng,oben,above,Wünschelrute, die auf dem Fußboden steht,19978.svg,45,,3
+下,xià,unten,below,Wünschelrute, die unter der Decke hängt,19979.svg,46,,3
+卡,kǎ,Steckkarte,card,wird im EC-Terminal nach oben und unten geschoben,21345.svg,47,,3
+卓,zhuó,hervorragend,eminent,Zauberstab, der von einer Sonnenblume emporragt,21331.svg,48,,3
+朝,cháo,Dynastie,dynasty,Sprühregen wird in der Sichel des Mondes gesammelt, dadurch gute Ernten und eine stabile Dynastie,26397.svg,49,,3
+嘲,cháo,verhöhnen,ridicule,Wenn man sich das „Maul“ über die Dynastie zerreißt,22066.svg,50,,3
 只,zhī,nur,only,,21482.svg,51,,4
 贝,bèi,Muschel,shellfish,,36125.svg,52,,4
 贴,tiē,aufkleben,paste,,36148.svg,53,,4
