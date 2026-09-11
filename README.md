@@ -131,3 +131,4 @@ The following css styles the cards:
 
 - add book 2
 - card types
+- rename stroke animation files with a leading underscore to prevent Anki from deleting them OR reference them from the field in the csv
